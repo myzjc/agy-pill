@@ -6,6 +6,50 @@
 
 界面默认使用**英文**，也可切换为中文。
 
+## 安装
+
+AGY Pill 按标准 Antigravity 插件安装，使用 Antigravity CLI。桌面胶囊和控制面板 sidecar 运行在 **Windows 上的 Antigravity App**。CLI 可以安装和管理插件，但不会运行 sidecar。
+
+在终端执行：
+
+```bash
+agy plugin install https://github.com/myzjc/agy-pill
+```
+
+如果安装本地检出目录：
+
+```bash
+agy plugin install ./agy-pill
+```
+
+然后确认插件已安装并启用：
+
+```bash
+agy plugin list
+```
+
+CLI 会把插件放到：
+
+```text
+~/.gemini/config/plugins/agy-pill/
+```
+
+在 Windows 上对应 `%USERPROFILE%\.gemini\config\plugins\agy-pill\`。安装后打开 Antigravity App。插件启用时，sidecar 会启动 `bin\agy-pill.exe`，桌面胶囊随即出现。
+
+如果列表里显示为 disabled：
+
+```bash
+agy plugin enable agy-pill
+```
+
+也可以在 App 的 **Plugins > Installed** 中启用。卸载：
+
+```bash
+agy plugin uninstall agy-pill
+```
+
+官方安装说明见 [Plugins](https://antigravity.google/docs/plugins/) 和 [Marketplace](https://antigravity.google/docs/marketplace/)。
+
 ## 桌面胶囊
 
 胶囊分为三个区域：

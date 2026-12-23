@@ -6,6 +6,50 @@ Minimal Fluent acrylic desktop companion for **Google Antigravity** on Windows. 
 
 The interface defaults to **English**. Chinese remains available.
 
+## Install
+
+AGY Pill is a standard Antigravity plugin. Install it with the Antigravity CLI. The desktop pill and the control-panel sidecar run in the **Antigravity App on Windows**. The CLI can install and manage the plugin, but it does not run sidecars.
+
+From a shell:
+
+```bash
+agy plugin install https://github.com/myzjc/agy-pill
+```
+
+To install a local checkout instead:
+
+```bash
+agy plugin install ./agy-pill
+```
+
+Then confirm the plugin is installed and enabled:
+
+```bash
+agy plugin list
+```
+
+The CLI stages the plugin at:
+
+```text
+~/.gemini/config/plugins/agy-pill/
+```
+
+On Windows this is `%USERPROFILE%\.gemini\config\plugins\agy-pill\`. After install, open the Antigravity App. While the plugin is enabled, the sidecar starts `bin\agy-pill.exe` and the floating pill appears.
+
+If the plugin is listed as disabled:
+
+```bash
+agy plugin enable agy-pill
+```
+
+You can also enable it in the App under **Plugins > Installed**. To remove it:
+
+```bash
+agy plugin uninstall agy-pill
+```
+
+Official install reference: [Plugins](https://antigravity.google/docs/plugins/) and [Marketplace](https://antigravity.google/docs/marketplace/).
+
 ## Desktop pill
 
 The pill has three zones:
