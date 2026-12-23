@@ -121,3 +121,7 @@ agy plugin uninstall agy-pill
 - `bin/agy-pill.exe`：编译后的桌面程序
 - `sidecars/pill/main.mjs`：侧栏进程、实时日志监听和控制面板
 - `skills/agy-pill/SKILL.md`：用于控制胶囊的 agent skill
+
+## 许可证
+
+本项目采用 MIT + NO CLAUDE License（`MITNC-1.0`）。全文见 [LICENSE](LICENSE)。

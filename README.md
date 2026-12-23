@@ -121,3 +121,7 @@ The sidecar and `agy-pill.exe` both read and write this file. Missing `language`
 - `bin/agy-pill.exe`: compiled desktop app
 - `sidecars/pill/main.mjs`: sidecar process, live transcript watch, and control panel
 - `skills/agy-pill/SKILL.md`: agent skill for controlling the pill
+
+## License
+
+This project is licensed under the MIT + NO CLAUDE License (`MITNC-1.0`). See [LICENSE](LICENSE).
