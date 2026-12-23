@@ -1186,7 +1186,7 @@ function playDemo(kind) {
   demoUntil = Date.now() + (kind === 'done' ? 4000 : 5000);
   const presets = {
     thinking: [t('demoThinkingTask'), t('thinkingStatus')],
-    coding: [t('demoCodingTask'), 'write_file · CodexPill.cs'],
+    coding: [t('demoCodingTask'), 'write_file · AgyPill.cs'],
     running: [t('demoRunningTask'), 'run_command · csc.exe'],
     waiting: ['', 'ask_question'],
     done: ['', t('doneStatus')],
@@ -1231,7 +1231,7 @@ async function submitInlinePrompt() {
   }
 }
 
-/* 60 FPS Waveform Animator matching CodexPill.cs */
+/* 60 FPS Waveform Animator matching AgyPill.cs */
 function animLoop(nowMs) {
   const t = nowMs / 1000;
   const activeDemo = Date.now() < demoUntil ? demoPhase : '';

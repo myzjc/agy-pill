@@ -23,7 +23,7 @@ using Forms = System.Windows.Forms;
 using Drawing = System.Drawing;
 using WpfColor = System.Windows.Media.Color;
 
-namespace CodexPillApp
+namespace AgyPillApp
 {
     public enum AgentPhase
     {
@@ -877,7 +877,7 @@ namespace CodexPillApp
         {
             EnsureDispatcherQueue();
 
-            _source = new HwndSource(new HwndSourceParameters("CodexPillGlass")
+            _source = new HwndSource(new HwndSourceParameters("AgyPillGlass")
             {
                 WindowStyle = WS_POPUP,
                 ExtendedWindowStyle = WS_EX_NOREDIRECTIONBITMAP | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE | WS_EX_TOPMOST | WS_EX_TRANSPARENT,
@@ -1109,7 +1109,7 @@ namespace CodexPillApp
 
         private SoftShadow()
         {
-            HwndSourceParameters hp = new HwndSourceParameters("CodexPillShadow")
+            HwndSourceParameters hp = new HwndSourceParameters("AgyPillShadow")
             {
                 WindowStyle = WS_POPUP,
                 ExtendedWindowStyle = WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE | WS_EX_TOPMOST,
@@ -1641,7 +1641,7 @@ namespace CodexPillApp
 
             MenuItem demoMenu = new MenuItem { Header = T("Preview task motion", "预览任务动效") };
             AddDemo(demoMenu, T("Thinking", "思考中"), AgentPhase.Thinking, T("Analyze the implementation", "分析实现方案"), T("Thinking…", "推理中…"));
-            AddDemo(demoMenu, T("Writing code", "编写代码"), AgentPhase.Coding, T("Refine Fluent acrylic compositing", "优化 Fluent 亚克力合成"), "write_file · CodexPill.cs");
+            AddDemo(demoMenu, T("Writing code", "编写代码"), AgentPhase.Coding, T("Refine Fluent acrylic compositing", "优化 Fluent 亚克力合成"), "write_file · AgyPill.cs");
             AddDemo(demoMenu, T("Running command", "执行命令"), AgentPhase.Running, T("Compile and verify the component", "编译并验证组件"), "run_command · csc.exe");
             AddDemo(demoMenu, T("Done", "已完成"), AgentPhase.Done, "", T("Done", "已完成"));
             menu.Items.Add(demoMenu);
@@ -2273,7 +2273,7 @@ namespace CodexPillApp
                     else if (c.StartsWith("demo:"))
                     {
                         string k = c.Substring(5);
-                        if (k == "coding") { _ongoingTaskText = T("Refine Fluent acrylic compositing", "优化 Fluent 亚克力合成"); _ongoingToolText = "write_file · CodexPill.cs"; TriggerDemo(AgentPhase.Coding, 5); }
+                        if (k == "coding") { _ongoingTaskText = T("Refine Fluent acrylic compositing", "优化 Fluent 亚克力合成"); _ongoingToolText = "write_file · AgyPill.cs"; TriggerDemo(AgentPhase.Coding, 5); }
                         else if (k == "thinking") { _ongoingTaskText = T("Analyze the implementation", "分析实现方案"); _ongoingToolText = "Thinking…"; TriggerDemo(AgentPhase.Thinking, 5); }
                         else if (k == "running") { _ongoingTaskText = T("Compile and verify the component", "编译并验证组件"); _ongoingToolText = "run_command · csc.exe"; TriggerDemo(AgentPhase.Running, 5); }
                         else if (k == "waiting") { _ongoingTaskText = ""; _ongoingToolText = "ask_question"; TriggerDemo(AgentPhase.Waiting, 5); }

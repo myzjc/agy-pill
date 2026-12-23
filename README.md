@@ -73,7 +73,7 @@ The sidecar and `agy-pill.exe` both read and write this file. Missing `language`
 
 ## Project layout
 
-- `src/CodexPill.cs`: WPF desktop pill, flyouts, tray, and acrylic windows
+- `src/AgyPill.cs`: WPF desktop pill, flyouts, tray, and acrylic windows
 - `bin/agy-pill.exe`: compiled desktop app
 - `sidecars/pill/main.mjs`: sidecar process, live transcript watch, and control panel
 - `skills/agy-pill/SKILL.md`: agent skill for controlling the pill

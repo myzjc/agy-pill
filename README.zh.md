@@ -73,7 +73,7 @@
 
 ## 项目结构
 
-- `src/CodexPill.cs`：WPF 桌面胶囊、弹出层、托盘和亚克力窗口
+- `src/AgyPill.cs`：WPF 桌面胶囊、弹出层、托盘和亚克力窗口
 - `bin/agy-pill.exe`：编译后的桌面程序
 - `sidecars/pill/main.mjs`：侧栏进程、实时日志监听和控制面板
 - `skills/agy-pill/SKILL.md`：用于控制胶囊的 agent skill
