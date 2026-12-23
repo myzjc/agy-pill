@@ -1,0 +1,15 @@
+{
+  "name": "agy-pill",
+  "displayName": "AGY Pill",
+  "version": "1.0.0",
+  "description": "Minimalist Codex-style floating desktop capsule for Antigravity on Windows — quick compose launcher and live 5-bar waveform status companion with zero hook latency.",
+  "logo": "assets/logo.svg",
+  "author": "Custom Local",
+  "homepage": "https://github.com/myzjc/agy-pill",
+  "repository": "https://github.com/myzjc/agy-pill",
+  "suggestedPrompts": [
+    "Open the AGY Pill control panel",
+    "Show or reset the floating AGY Pill position on my desktop",
+    "Switch AGY Pill between Light and Dark theme"
+  ]
+}
